@@ -15,42 +15,6 @@
 
 
 <br/>
-<p>
-  <a href="https://benzianeyounes.dev/" target="_blank">
-    <img src="https://img.shields.io/badge/My Portfolio-003580?style=flat-square&logo=linkfire&logoColor=white" style="height:34px; object-fit:contain;"/>
-	    <a href="https://younesbenziane.me/" target="_blank">
-    <img src="https://img.shields.io/badge/Second%20Portfolio-003580?style=flat-square&logo=linkfire&logoColor=white" style="height:34px; object-fit:contain;"/>
-  </a>
- <a href="https://benzianeyounes.dev/EN.pdf" target="_blank"> 
-  <img src="https://img.shields.io/badge/My%20CV%20(EN)-005520?style=flat-square&logo=googledrive&logoColor=white" 
-       style="height:34px; object-fit:contain;"/> 
-</a> 
-	  <a href="https://benzianeyounes.dev/hu.pdf" target="_blank">
-  <img src="https://img.shields.io/badge/My%20CV%20(HU)-005520?style=flat-square&logo=googledrive&logoColor=white" 
-       style="height:34px; object-fit:contain;"/>
-</a>
-<a href="https://benzianeyounes.dev/FR.pdf" target="_blank">
-  <img src="https://img.shields.io/badge/My%20CV%20(FR)-005520?style=flat-square&logo=googledrive&logoColor=white" 
-       style="height:34px; object-fit:contain;"/>
-</a> 
-<a href="https://meetyourskills.tech" target="_blank">
-  <img src="https://img.shields.io/badge/FOUNDER%20OF-8B0000?style=flat-square&logo=vercel&logoColor=white" style="height:34px; object-fit:contain;"/>
-</a>
-	<a href="https://buymeacoffee.com/younesbenzv" target="_blank"> <img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=flat-square&logo=buymeacoffee&logoColor=000000" style="height:34px; object-fit:contain;"/> </a>
-	
-
-	
-
-
- 
-<!--  <a href="https://buymeacoffee.com/younesbenzv" target="_blank">
-  <img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-6F4E37?style=flat-square&logo=buymeacoffee&logoColor=white" 
-       style="height:34px; object-fit:contain;" />
-</a> -->
-  <p align="center">
-    <a href="https://github.com/Jones-6199?tab=repositories" target="_blank"> <!-- Google Me -->
-      <img src="https://readme-typing-svg.herokuapp.com/?lines=Follow%20to%20get%20New%20Updates;Check%20my%20Popular%20Repositories&font=Bold%20Code&center=true&color=30F050&pause=2000"></a>
-  </p>
   
 
 <!-- <p >
