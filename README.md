@@ -322,6 +322,6 @@
 
 
 <h3 align="center"> You can also find me here:</h3> <!-- </a> <a href="https://github.com/Jones-6199"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="40"/></a> --> <a href="https://www.linkedin.com/in/amirtha-varshini-18a7b6313/"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR65EIAfPoKybFVtUZVzBQeJw-oKlkOsFKO0Q&s" width="40"/></a>
----
+
 
 ⭐️ *Thanks for visiting my profile! Don’t forget to check out my projects.*
