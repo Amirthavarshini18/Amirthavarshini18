@@ -1,327 +1,135 @@
-<h2 align="center"> <i> Hey! Nice to see you, I'm AMIRTHA VARSHINI N J.</i> </h2>
-
-<div align="center" width="50">
-
-<p align="center">
 <div align="center">
 
-</div>
-<!-- ss -->
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:4338CA,100:9333EA&height=220&section=header&text=Amirtha%20Varshini%20N%20J&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Frontend%20Developer%20%7C%20UI%2FUX%20Designer&descSize=18&descAlignY=58" />
 
-
-
-
-
-
-
-<br/>
-  
-
-<!-- <p >
-	<i>♦ Frontend Developer based in Algeria. A self-taught Software Developer with a strong motivation to learn new technologies and explore everything related to web development. Constantly improving my skills, and contributing to projects that make an impact. </i>
-	</br>
-	<i>♦	My long-term goal is to grow into a full-stack developer. I love learning new tools, exploring best practices, and turning ideas into real, functional products. I'm always open to collaboration and excited to contribute to impactful projects.</i>
-	 </br>
-	 <i>♦	Open to new opportunities and collaborations on Web Development , always excited to learn, grow, and take on new challenges.</i>
-	 </br>  <i>♦	Founder and lead instructor of MeetyourSkills, an educational platform offering live web development sessions, hands-on projects, and practical learning opportunities.</i>
-	 
-	
-	 
-		
-</p> -->
-<!-- <b> ** Always learning, always coding, always improving ** </b>  -->
- 
-
-  <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="25">
-
-
-
-<div align="left">
-	<img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="25">
-</div>
-<div align="right">
-  <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="25">
-</div>
-
-<h3 align="center"> <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="25">
-   Tech Stack :</h3>
-
-<p align="center">
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="HTML5" width="40" height="40"/>
-  </a>
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="CSS3" width="40" height="40"/>
-  </a>
-  <a href="https://sass-lang.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="SASS" width="40" height="40"/>
-  </a>
-  <a href="https://getbootstrap.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original-wordmark.svg" alt="Bootstrap" width="40" height="40"/>
-  </a>
-	
-  <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="40" height="40"/>
-  </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40"/>
-  </a>
-  <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="40" height="40"/>
-  </a>
-  <a href="https://react.dev/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="React" width="40" height="40"/>
-  </a>
-  <a href="https://mui.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/materialui/materialui-original.svg" alt="Material UI" width="40" height="40"/>
-  </a>
-	  <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a>
-  <a href="https://nestjs.com/" target="_blank" rel="noreferrer">
-  <br/>
- 
-</a>
-<a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> 
-  <a href="https://nestjs.com/" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-original-wordmark.svg" 
-       alt="nestjs" width="40" height="40"/>
-</a>
-<a href="https://angular.io/" target="_blank" rel="noreferrer">
-  <img 
-    src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angular/angular-original.svg" 
-    alt="angular" 
-    width="40" 
-    height="40"
-  />
-</a>
-<a href="https://nextjs.org/" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original-wordmark.svg"
-       alt="nextjs"
-       width="40"
-       height="40"/>
-</a>
-
-
-<a href="https://vuejs.org/" target="_blank" rel="noreferrer">
-  <img 
-    src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original.svg" 
-    alt="vuejs" 
-    width="40" 
-    height="40"
-  />
-</a>
-<a href="https://redux.js.org/" target="_blank" rel="noreferrer">
-  <img 
-    src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" 
-    alt="redux" 
-    width="40" 
-    height="40"
-  />
-</a>
-<a href="https://wordpress.org/" target="_blank" rel="noreferrer">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/9/98/WordPress_blue_logo.svg"
-       alt="WordPress"
-       width="40"
-       height="40"/>
-</a>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" width="40"/>
-<a href="https://www.docker.com/" target="_blank" rel="noreferrer">
-  <img
-    src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg"
-    alt="docker"
-    width="40"
-    height="40"
-  />
-</a>
-<a href="https://www.java.com/" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/>
-</a>
-<a href="https://www.php.net/" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/>
-</a>
-<a href="https://www.python.org/" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
-</a>
-
-</p>
-
-
-###
-<h3 align="center">
- <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width ="25"><b> </b>
-  <span>
-    &nbsp;Tools & DevOps :
-  </span>
-</h3>
-
-<p align="center">
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="40" height="40"/>
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=23&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Frontend+Developer;UI%2FUX+Designer;Creative+Problem+Solver;Always+Learning+New+Things" alt="Typing Animation" />
   </a>
 
-  <a href="https://github.com/" target="_blank" rel="noreferrer">
-    <img src="https://cdn.pixabay.com/photo/2022/01/30/13/33/github-6980894_960_720.png" alt="GitHub" width="40" height="40"/>
-  </a>
-
-  <a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="VS Code" width="40" height="40"/>
-  </a>
-
-  <a href="https://code.visualstudio.com/insiders/" target="_blank" rel="noreferrer">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/4/4b/Visual_Studio_Code_Insiders_1.36_icon.svg" alt="VS Code Insiders" width="40" height="40"/>
-  </a>
-
-  <a href="https://gitlab.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/gitlab/gitlab-original.svg" alt="GitLab" width="40" height="40"/>
-  </a>
-
-  <a href="https://vitejs.dev/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vitejs/vitejs-original.svg" alt="Vite" width="40" height="40"/>
-  </a>
-
-  <a href="https://www.npmjs.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/npm/npm-original-wordmark.svg" alt="npm" width="40" height="40"/>
-  </a>
-
-  <a href="https://yarnpkg.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/yarn/yarn-original.svg" alt="Yarn" width="40" height="40"/>
-  </a>
-
-  <a href="https://mui.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/materialui/materialui-original.svg" alt="Material UI" width="40" height="40"/>
-  </a>
-
-  <a href="https://cursor.com/" target="_blank" rel="noreferrer">
-    <img src="https://avatars.githubusercontent.com/u/139895814?s=200&v=4" alt="Cursor" width="40" height="40"/>
-  </a>
   <br/>
 
-  <a href="https://vercel.com/" target="_blank" rel="noreferrer">
-    <img src="https://skillicons.dev/icons?i=vercel&theme=dark" alt="Vercel" width="40" height="40"/>
-  </a>
+  <img src="https://komarev.com/ghpvc/?username=Amirthavarshini18&label=Profile%20Views&color=8b5cf6&style=for-the-badge" />
 
-  <a href="https://firebase.google.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="Firebase" width="40" height="40"/>
-  </a>
-
-  <a href="https://visualstudio.microsoft.com/" target="_blank" rel="noreferrer">
-    <img src="https://skillicons.dev/icons?i=visualstudio&theme=dark" alt="Visual Studio" width="40" height="40"/>
-  </a>
-
-  <a href="https://bitbucket.org/" target="_blank" rel="noreferrer">
-    <img src="https://skillicons.dev/icons?i=bitbucket&theme=dark" alt="Bitbucket" width="40" height="40"/>
-  </a>
-
-  <a href="https://www.netlify.com/" target="_blank" rel="noreferrer">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/netlify-dark.svg"/>
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/netlify.svg"/>
-      <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/netlify.svg" alt="Netlify" width="40" height="40"/>
-    </picture>
-  </a>
-
-  <a href="https://www.jetbrains.com/pycharm/" target="_blank" rel="noreferrer">
-    <img src="https://skillicons.dev/icons?i=pycharm&theme=dark" alt="PyCharm" width="40" height="40"/>
-  </a>
-
-  <a href="https://www.postman.com/" target="_blank" rel="noreferrer">
-    <img src="https://skillicons.dev/icons?i=postman&theme=dark" alt="Postman" width="40" height="40"/>
-  </a>
-
-  <a href="https://insomnia.rest/" target="_blank" rel="noreferrer">
-    <img src="https://cdn.iconscout.com/icon/free/png-256/insomnia-282591.png" alt="Insomnia" width="40" height="40"/>
-  </a>
-
-  <a href="https://swagger.io/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/swagger/swagger-original.svg" alt="Swagger" width="40" height="40"/>
-  </a>
-
-  <a href="https://notebooklm.google.com/" target="_blank" rel="noreferrer">
-    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTT0O4Joy_hQL3OehHSHfdVBsNu-ebZZ-V-vw&s" alt="NotebookLM" width="40" height="40"/>
-  </a>
-</p>
-
-
-
-
-
-
-<h3 align="center">
- <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width ="25"><b> </b>
-  <span>
-    &nbsp; UI / UX Design :
-  </span>
-</h3>
-<img
-  src="https://cdn-1.webcatalog.io/catalog/framer/framer-icon-filled-256.webp"
-  width="40" height="40"
-  alt="Framer"
-  title="Framer"
-/>
-
-<a href="https://www.figma.com/" target="_blank" rel="noreferrer">
-  <img 
-    src="https://skillicons.dev/icons?i=figma&theme=dark" 
-    width="40" height="40"
-    alt="Figma" 
-    title="Figma"
-  />
-</a>
-
-<a href="#" title="UI/UX Design">
-  <img 
-    src="https://cdn-icons-png.flaticon.com/512/3159/3159310.png" 
-   width="40" height="40"
-    alt="UI/UX Design"
-  />
-</a>
-<img src="https://raw.githubusercontent.com/mohammed-esi/mohammed-esi/refs/heads/main/assets/images/adobe-photoshop%201.png" width="40" height="40"/>
-
-<h3 align="center">
- <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width ="25"><b> </b>
- 
-<span>
-    &nbsp;Automation & AI
- :
-  </span>
-</h3>
-<a href="https://www.deepseek.ai/" target="_blank" rel="noreferrer">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://www.aliwebs.dev/icons/deepseek.webp" />
-    <source media="(prefers-color-scheme: light)" srcset="https://www.aliwebs.dev/icons/deepseek.webp" />
-    <img src="https://www.aliwebs.dev/icons/deepseek.webp" width="40" height="40" alt="DeepSeek" title="DeepSeek"/>
-  </picture>
-
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://www.aliwebs.dev/icons/chatgpt.webp" />
-    <source media="(prefers-color-scheme: light)" srcset="https://www.aliwebs.dev/icons/chatgpt.webp" />
-    <img src="https://www.aliwebs.dev/icons/chatgpt.webp" width="40" height="40" alt="ChatGPT" title="ChatGPT"/>
-  </picture>
-
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://www.aliwebs.dev/icons/lovable.webp" />
-    <source media="(prefers-color-scheme: light)" srcset="https://www.aliwebs.dev/icons/lovable.webp" />
-    <img src="https://www.aliwebs.dev/icons/lovable.webp" width="40" height="40" alt="Lovable AI" title="Lovable AI"/>
-  </picture>
-</a>
-<a href="https://claude.ai/" target="_blank" rel="noreferrer">
-  <img src="https://www.fortsoft.com.ua/upload/iblock/35e/claude_ai_fortsoft.png" alt="Claude AI" width="40" height="40" />
-</a>
-</p>
-
-<div align="left">
-	<img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="25">
-</div>
-<div align="right">
-  <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="25">
 </div>
 
+---
+
+## 👩‍💻 About Me
+
+<img align="right" width="320" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
+
+- 🎓 Passionate Frontend Developer
+- 🎨 Interested in UI/UX Design
+- 🌱 Currently exploring modern web technologies
+- 🚀 Aspiring Full Stack Developer
+- 🤝 Open to collaborations and opportunities
+- 👩‍🏫 Founder and Lead Instructor at MeetyourSkills
+- 💡 Passionate about building creative digital experiences
+
+<br clear="both"/>
+
+---
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+### 🌐 Frontend
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react&theme=dark" />
+
+### 🎨 Styling & UI
+
+<img src="https://skillicons.dev/icons?i=tailwind,figma&theme=dark" />
+
+### ⚙️ Backend
+
+<img src="https://skillicons.dev/icons?i=nodejs,java,python&theme=dark" />
+
+### 🗄️ Databases
+
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres&theme=dark" />
+
+### ☁️ DevOps & Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,vscode,postman,vite,npm,vercel,netlify&theme=dark" />
+
+</div>
+
+---
+
+## 🤖 AI & Automation
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/ChatGPT-412991?style=for-the-badge&logo=openai&logoColor=white" />
+<img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
+<img src="https://img.shields.io/badge/DeepSeek-4D6BFE?style=for-the-badge&logo=deepseek&logoColor=white" />
+<img src="https://img.shields.io/badge/Lovable-FF69B4?style=for-the-badge&logo=lovable&logoColor=white" />
+
+</div>
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Amirthavarshini18&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117" />
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Amirthavarshini18&layout=compact&theme=radical&hide_border=true&bg_color=0D1117" />
+
+</div>
+
+---
+
+## 🔥 GitHub Streak
+
+<div align="center">
+
+<img width="75%" src="https://streak-stats.demolab.com?user=Amirthavarshini18&theme=radical&hide_border=true&background=0D1117" />
+
+</div>
+
+---
 
 
 
+## 📈 Contribution Activity
 
+<div align="center">
 
-<h3 align="center"> You can also find me here:</h3> <!-- </a> <a href="https://github.com/Jones-6199"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="40"/></a> --> <a href="https://www.linkedin.com/in/amirtha-varshini-18a7b6313/"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR65EIAfPoKybFVtUZVzBQeJw-oKlkOsFKO0Q&s" width="40"/></a>
+  <img width="100%"
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Amirthavarshini18&theme=react-dark&bg_color=0D1117&color=A855F7&line=8B5CF6&point=FFFFFF&area=true&hide_border=true"
+    alt="GitHub Contribution Activity"
+  />
 
+</div>
 
-⭐️ *Thanks for visiting my profile! Don’t forget to check out my projects.*
+---
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/amirtha-varshini-18a7b6313/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="https://github.com/Amirthavarshini18">
+  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### ✨ Thanks for visiting my profile!
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=A855F7&center=true&vCenter=true&width=500&lines=Keep+Learning;Keep+Building;Keep+Growing" />
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:4338CA,100:9333EA&height=120&section=footer" />
+
+</div>
