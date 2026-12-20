@@ -18,13 +18,11 @@
 
 <img align="right" width="320" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
 
-- 🎓 Passionate Frontend Developer
+- 🎓 Passionate DevOps Engineer
 - 🎨 Interested in UI/UX Design
 - 🌱 Currently exploring modern web technologies
-- 🚀 Aspiring Full Stack Developer
+- 🚀 Aspiring DevOps Engineer
 - 🤝 Open to collaborations and opportunities
-- 👩‍🏫 Founder and Lead Instructor at MeetyourSkills
-- 💡 Passionate about building creative digital experiences
 
 <br clear="both"/>
 
