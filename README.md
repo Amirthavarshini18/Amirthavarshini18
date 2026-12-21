@@ -19,12 +19,19 @@
 <img align="right" width="320" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
 
 🎓 Computer Science & Engineering Student | Aspiring Software Engineer
+
 💻 Exploring DevOps, Cloud Computing & Full-Stack Development
+
 🎨 Interested in UI/UX Design and Creative Frontend Experiences
+
 🤖 Curious about AI/ML and Building Innovative Solutions
+
 🚀 Turning Ideas into Projects and Learning Through Real-World Experiences
+
 🎤 Toastmasters Leader | Communication & Leadership Enthusiast
+
 🌱 Always Learning, Experimenting and Growing
+
 🤝 Open to Collaborations, Networking and New Opportunities
 
 <br clear="both"/>
