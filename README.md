@@ -16,7 +16,7 @@
 
 ## 👩‍💻 About Me
 
-<img align="right" width="320" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
+<img align="right" width="320" src="./female_programmer_workflow.gif" />
 
 🎓 Computer Science & Engineering Student | Aspiring Software Engineer
 
@@ -34,7 +34,7 @@
 
 🤝 Open to Collaborations, Networking and New Opportunities
 
-<br clear="both"/>
+<br clear="right"/>
 
 ---
 
