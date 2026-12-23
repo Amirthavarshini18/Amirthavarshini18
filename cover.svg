@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340">
+
+  <rect width="1200" height="340" fill="#F8F3EB"/>
+
+  <!-- Editorial border -->
+  <rect x="18" y="18" width="1164" height="304"
+        fill="none" stroke="#8B4557" stroke-width="1.5"/>
+
+  <path d="M40 65 H1160" stroke="#8B4557" stroke-width="1"/>
+  <path d="M40 275 H1160" stroke="#8B4557" stroke-width="1"/>
+
+  <text x="42" y="49" fill="#8B4557"
+        font-family="monospace" font-size="14" letter-spacing="4">
+    THE AMIRTHA ARCHIVE
+  </text>
+
+  <text x="1158" y="49" text-anchor="end"
+        fill="#8B4557" font-family="monospace" font-size="14">
+    VOL. 01 / 2026
+  </text>
+
+  <!-- Name -->
+  <text x="65" y="153" fill="#3D302D"
+        font-family="Georgia, serif" font-size="62">
+    Amirtha Varshini
+  </text>
+
+  <text x="68" y="210" fill="#8B4557"
+        font-family="Georgia, serif" font-style="italic" font-size="35">
+    N J
+  </text>
+
+  <text x="68" y="247" fill="#65544C"
+        font-family="Arial, sans-serif" font-size="18" letter-spacing="2">
+    ENGINEERING · DESIGN · CREATIVITY
+  </text>
+
+  <!-- Custom monogram seal -->
+  <g transform="translate(995 170)">
+    <circle r="92" fill="#8B4557"/>
+    <circle r="81" fill="none" stroke="#F8F3EB" stroke-width="1"/>
+    <circle r="74" fill="none" stroke="#F8F3EB"
+            stroke-width="1" stroke-dasharray="3 5"/>
+
+    <text y="15" text-anchor="middle" fill="#F8F3EB"
+          font-family="Georgia, serif" font-size="58"
+          font-style="italic">AV</text>
+
+    <path d="M-18 33 H18" stroke="#F8F3EB"/>
+  </g>
+
+  <text x="42" y="303" fill="#8B4557"
+        font-family="monospace" font-size="12" letter-spacing="3">
+    PERSONAL PORTFOLIO
+  </text>
+
+  <text x="1158" y="303" text-anchor="end"
+        fill="#8B4557" font-family="monospace" font-size="12">
+    EST. 2026
+  </text>
+
+</svg>
