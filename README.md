@@ -1,143 +1,143 @@
 <div align="center">
 
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:4338CA,100:9333EA&height=220&section=header&text=Amirtha%20Varshini%20N%20J&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Frontend%20Developer%20%7C%20UI%2FUX%20Designer&descSize=18&descAlignY=58" />
+<img width="100%" src="cover.svg" />
 
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=23&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=DevOps+Engineer;UI%2FUX+Designer;Creative+Problem+Solver;Always+Learning+New+Things" alt="Typing Animation" />
-  </a>
+<br/>
 
-  <br/>
-
-  <img src="https://komarev.com/ghpvc/?username=Amirthavarshini18&label=Profile%20Views&color=8b5cf6&style=for-the-badge" />
+<a href="https://www.linkedin.com/in/amirtha-varshini-18a7b6313/">
+  <img src="https://img.shields.io/badge/LinkedIn-8B4557?style=flat-square&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://github.com/Amirthavarshini18">
+  <img src="https://img.shields.io/badge/GitHub-3D302D?style=flat-square&logo=github&logoColor=white" />
+</a>
 
 </div>
 
----
+<br/>
 
-## 👩‍💻 About Me
+## 01 — The Introduction
 
-<img align="right" width="320" src="./female_programmer_workflow.gif" />
+> *“I believe great technology is where engineering meets imagination.”*
 
-🎓 Computer Science & Engineering Student | Aspiring Software Engineer
+I'm **Amirtha Varshini N J**, a Computer Science and Engineering student who enjoys creating meaningful digital experiences.
 
-💻 Exploring DevOps, Cloud Computing & Full-Stack Development
+My interests span software engineering, cloud infrastructure, DevOps and interface design.
 
-🎨 Interested in UI/UX Design and Creative Frontend Experiences
+I love exploring how things work, building solutions from scratch and communicating ideas through technology and leadership.
 
-🤖 Curious about AI/ML and Building Innovative Solutions
+<br/>
 
-🚀 Turning Ideas into Projects and Learning Through Real-World Experiences
-
-🎤 Toastmasters Leader | Communication & Leadership Enthusiast
-
-🌱 Always Learning, Experimenting and Growing
-
-🤝 Open to Collaborations, Networking and New Opportunities
-
-<br clear="right"/>
-
----
-
-## 🛠️ Tech Stack
+## 02 — My Creative Compass
 
 <div align="center">
 
-### 🌐 Frontend
-
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react&theme=dark" />
-
-### 🎨 Styling & UI
-
-<img src="https://skillicons.dev/icons?i=tailwind,figma&theme=dark" />
-
-### ⚙️ Backend
-
-<img src="https://skillicons.dev/icons?i=nodejs,java,python&theme=dark" />
-
-### 🗄️ Databases
-
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres&theme=dark" />
-
-### ☁️ DevOps & Tools
-
-<img src="https://skillicons.dev/icons?i=git,github,docker,vscode,postman,vite,npm,vercel,netlify&theme=dark" />
+<img width="100%" src="compass.svg" />
 
 </div>
 
----
+<br/>
 
-## 🤖 AI & Automation
+## 03 — The Technology Collection
+
+<table>
+<tr>
+<td width="50%" align="center">
+
+### Development
+
+<img src="https://skillicons.dev/icons?i=java,python,js,ts,nodejs&theme=light" />
+
+<sub>Programming & Backend</sub>
+
+</td>
+<td width="50%" align="center">
+
+### Interfaces
+
+<img src="https://skillicons.dev/icons?i=html,css,react,tailwind,figma&theme=light" />
+
+<sub>Frontend & Design</sub>
+
+</td>
+</tr>
+
+<tr>
+<td align="center">
+
+### Infrastructure
+
+<img src="https://skillicons.dev/icons?i=docker,linux,git,github&theme=light" />
+
+<sub>DevOps & Version Control</sub>
+
+</td>
+<td align="center">
+
+### Data
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb&theme=light" />
+
+<sub>Database Management</sub>
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+## 04 — Currently Exploring
+
+- ☁️ Cloud Computing & DevOps
+- 🧩 Full-Stack Application Development
+- 🎨 Human-Centred Interface Design
+- 🤖 Artificial Intelligence & Machine Learning
+- ⚙️ Automation and Modern Engineering
+
+<br/>
+
+## 05 — Beyond Engineering
+
+| Interest | Perspective |
+|---|---|
+| 🎤 Toastmasters | Communication & Leadership |
+| 🎨 UI/UX | Creativity & Human Experience |
+| 💡 Innovation | Turning ideas into solutions |
+| 🌱 Learning | Growing through experimentation |
+
+<br/>
+
+## 06 — My GitHub Journal
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/ChatGPT-412991?style=for-the-badge&logo=openai&logoColor=white" />
-<img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
-<img src="https://img.shields.io/badge/DeepSeek-4D6BFE?style=for-the-badge&logo=deepseek&logoColor=white" />
-<img src="https://img.shields.io/badge/Lovable-FF69B4?style=for-the-badge&logo=lovable&logoColor=white" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Amirthavarshini18&show_icons=true&hide_border=true&bg_color=F8F3EB&title_color=8B4557&text_color=3D302D&icon_color=8B4557" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Amirthavarshini18&layout=compact&hide_border=true&bg_color=F8F3EB&title_color=8B4557&text_color=3D302D" />
 
 </div>
 
----
-
-## 📊 GitHub Statistics
+<br/>
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Amirthavarshini18&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117" />
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Amirthavarshini18&layout=compact&theme=radical&hide_border=true&bg_color=0D1117" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Amirthavarshini18&bg_color=F8F3EB&color=3D302D&line=8B4557&point=BD8B72&area=true&hide_border=true" />
 
 </div>
 
----
+<br/>
 
-## 🔥 GitHub Streak
+## 07 — Get in Touch
 
-<div align="center">
-
-<img width="75%" src="https://streak-stats.demolab.com?user=Amirthavarshini18&theme=radical&hide_border=true&background=0D1117" />
-
-</div>
-
----
-
-
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-  <img width="100%"
-    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Amirthavarshini18&theme=react-dark&bg_color=0D1117&color=A855F7&line=8B5CF6&point=FFFFFF&area=true&hide_border=true"
-    alt="GitHub Contribution Activity"
-  />
-
-</div>
-
----
-
-## 🤝 Connect With Me
+I'm open to interesting collaborations, creative projects and software engineering opportunities.
 
 <div align="center">
 
 <a href="https://www.linkedin.com/in/amirtha-varshini-18a7b6313/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/Let's%20Connect-LinkedIn-8B4557?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
-<a href="https://github.com/Amirthavarshini18">
-  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+<br/><br/>
 
-</div>
-
----
-
-<div align="center">
-
-### ✨ Thanks for visiting my profile!
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=A855F7&center=true&vCenter=true&width=500&lines=Keep+Learning;Keep+Building;Keep+Growing" />
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:4338CA,100:9333EA&height=120&section=footer" />
+<img width="100%" src="footer.svg" />
 
 </div>
