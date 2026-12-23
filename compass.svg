@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1000" height="280" viewBox="0 0 1000 280">
+
+  <rect width="1000" height="280" rx="12" fill="#F8F3EB"/>
+
+  <g fill="none" stroke="#BD8B72" stroke-width="1.5">
+    <path d="M500 140 L155 65"/>
+    <path d="M500 140 L155 215"/>
+    <path d="M500 140 L845 65"/>
+    <path d="M500 140 L845 215"/>
+  </g>
+
+  <g fill="#8B4557">
+    <circle cx="155" cy="65" r="5"/>
+    <circle cx="155" cy="215" r="5"/>
+    <circle cx="845" cy="65" r="5"/>
+    <circle cx="845" cy="215" r="5"/>
+  </g>
+
+  <circle cx="500" cy="140" r="67" fill="#8B4557"/>
+  <circle cx="500" cy="140" r="57"
+          fill="none" stroke="#F8F3EB" stroke-width="1"/>
+
+  <text x="500" y="151" text-anchor="middle"
+        font-family="Georgia, serif" font-size="42"
+        font-style="italic" fill="#F8F3EB">AV</text>
+
+  <g font-family="Georgia, serif" font-size="25"
+     fill="#3D302D" text-anchor="middle">
+    <text x="155" y="42">Software</text>
+    <text x="155" y="253">DevOps</text>
+    <text x="845" y="42">UI/UX Design</text>
+    <text x="845" y="253">Cloud</text>
+  </g>
+
+  <g font-family="monospace" font-size="12"
+     fill="#8B4557" text-anchor="middle">
+    <text x="155" y="88">BUILD</text>
+    <text x="155" y="201">AUTOMATE</text>
+    <text x="845" y="88">CREATE</text>
+    <text x="845" y="201">SCALE</text>
+  </g>
+
+</svg>
