@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="120" viewBox="0 0 1200 120">
+
+  <rect width="1200" height="120" fill="#8B4557"/>
+
+  <text x="600" y="53" text-anchor="middle"
+        font-family="Georgia, serif" font-style="italic"
+        font-size="29" fill="#F8F3EB">
+    Until the next creation.
+  </text>
+
+  <text x="600" y="86" text-anchor="middle"
+        font-family="monospace" font-size="14"
+        letter-spacing="5" fill="#F8F3EB">
+    AMIRTHA VARSHINI N J
+  </text>
+
+</svg>
