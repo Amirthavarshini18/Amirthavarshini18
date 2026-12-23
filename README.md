@@ -114,17 +114,11 @@ I love exploring how things work, building solutions from scratch and communicat
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Amirthavarshini18&layout=compact&hide_border=true&bg_color=F8F3EB&title_color=8B4557&text_color=3D302D" />
 
-</div>
+<br/><br/>
 
-<br/>
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Amirthavarshini18&bg_color=F8F3EB&color=3D302D&line=8B4557&point=BD8B72&area=true&hide_border=true" />
+<img width="80%" src="https://streak-stats.demolab.com?user=Amirthavarshini18&hide_border=true&background=F8F3EB&ring=8B4557&fire=BD8B72&currStreakLabel=8B4557&sideLabels=3D302D&dates=65544C&currStreakNum=3D302D&sideNums=3D302D" />
 
 </div>
-
-<br/>
 
 ## 07 — Get in Touch
 
